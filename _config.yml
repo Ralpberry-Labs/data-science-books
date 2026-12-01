@@ -1,0 +1,6 @@
+title: "Best Data Science Books: Free and Paid Reading List for 2027"
+description: "Best data science books, free and paid: Python and R, statistics, machine learning, Bayesian, causal inference, forecasting, A/B testing, visualization and SQL, with legally free PDFs marked, a reading roadmap and projects."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
